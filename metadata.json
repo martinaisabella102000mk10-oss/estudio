@@ -1,0 +1,6 @@
+{
+  "name": "Motor de Estudio Inteligente",
+  "description": "Un generador interactivo de exámenes y evaluador pedagógico inteligente diseñado para potenciar el aprendizaje profundo mediante analogías y explicaciones personalizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
